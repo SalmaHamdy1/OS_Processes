@@ -1,0 +1,44 @@
+1- exercise one:
+the first two includes 
+#include <stdio.h> for input and output library 
+#include <unistd.h> provides access to unix system calls and functions 
+pid_t is a datatype and pid is the variable. fork() creates a new process (child process)
+getpid(): return the id of the current process.
+p==0 means its running in the child process 
+p>0 its running in the parent proces so its giving a positive value and the value is the child's PID
+p<0 failes the creation 
+gcc is the c compile and the process_creation is the executable file name 
+
+2- exercise two:
+the & in sleep 300 means its running in the background of the current shell
+jobs gives the background jobs started in the current shell 
+
+3- exercise three:
+ps: find info about the processses 
+aux: gives all proccesses in system
+|:make the output of a command an input for another command 
+grep sleep: filter all the processes with sleep command 
+kill:send a signal to request the process to terminates (SIGTERM)
+
+4- exercise four:
+kill -Stop : request a signal to suspend a specific process (SIGSTOP)
+kill -CONT: send a (SIGCONT)signal to resume a stopped process  
+the difference between SIGTERM and SIGSTOP that in SIGTERM signal it terminates a process like its no longer in the memory but 
+SIGSTOP signal it suspens a process but it still in the memory and can be resumed.
+
+5- What is a linker?
+a linker is a program that combines/links between object files to create an executable file. 
+and simply we are using linker in exercise 5 by splitting a program into multiple object files (file1-file2) into an executable file (process_creation) 
+in file1.c we create the method hello and use it in file2.c without linker it would be an error 
+gcc handling both compilation and linking.
+lastly we modifyed file2.c and use linker again  to update the program.
+
+6- What is a loader? 
+it loads the executable program into memory to start running and makes sure the required
+ shared libraries are available so we use  ldd (list dynamic dependencies),
+it outputs the libraries required by the executable program and depends on like
+ libc.so.6 which provides standard C functions like printf().  
+
+7- what is Makefile?
+is a file contains instructions to compile the programs without writting the gcc everytime, it contains the process_creation and the output_program and simple_program so we can compile it by a make command and execute it. i also added the clean target because i tried to execute it but it didnt work because the executable files were already placed in the folder so clean target helps me delete the executable file not the .c . 
+cc specifies the compiler, CFLAGS enables compiler warnings and all builds the programs. 
