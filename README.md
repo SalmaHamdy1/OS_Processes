@@ -1,3 +1,4 @@
+
 Basic Forks and C Style Development 
 Description 
 this project is part of Assignment 2. it focuses on process creation fork() and C programming development. 
@@ -19,3 +20,5 @@ to run each one:
 ./simple_program 
 to remove  the already executed files: make clean 
 to display the shared libraries required by the program, run: ldd simple_program 
+# OS_Processes
+assignment2_Basic forks and C Style Development
